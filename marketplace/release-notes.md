@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.5.1.0
+
+- Marketplace compliance: the action list is now 30 entries (the guideline ceiling); hidden entries stay registered and keep their UUIDs.
+- The property inspector title uses the current product name.
+
+
 ## 0.5.0.0
 
 - First Marketplace release: named **ATEM Remote**, DRM protection enabled (`SDKVersion: 3`),

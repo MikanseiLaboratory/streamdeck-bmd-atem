@@ -8,7 +8,7 @@
   "Description": "ATEM Remote puts any Blackmagic ATEM switcher on your Stream Deck. Cut, auto, fade to black, program and preview buses, AUX and downstream keys, all from one deck, or from several switchers on your network.\n\nKeys carry live tally: program goes red, preview green, and the DSK keys light up while the keyer is on air or in transition. On Stream Deck +, dials step through AUX sources and media player slots.\n\n- Any number of ATEM switchers, grouped and named in the property inspector\n- Cut, Auto, Cut to Black and Fade to Black\n- Program and Preview source selection, with tally\n- AUX output, downstream keyer cut, fill and on-air\n- Media player stills and clips, with empty slots skipped\n- One supervised session per switcher, reconnecting on its own\n- Keys and Stream Deck + dials\n\nRequirements: an ATEM switcher reachable over the network, Stream Deck 7.1 or later, Windows 10 or 11 (64-bit) or macOS 13 Ventura or later. The plugin only talks to your switchers on your own network and collects no data.\n\nListing artwork was created with AI assistance and edited by hand.",
   "Icon": "Images/plugin",
   "Name": "ATEM Remote",
-  "Version": "0.5.0.0",
+  "Version": "0.5.1.0",
   "UUID": "dev.miseinul.atem",
   "OS": [
     {
