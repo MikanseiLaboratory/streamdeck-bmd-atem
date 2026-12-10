@@ -1,35 +1,38 @@
 {
   "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
   "SDKVersion": 3,
-  "Author": "未完成成果物研究所",
+  "Author": "MikanseiLaboratory",
   "CodePath": "streamdeck-atem",
   "CodePathMac": "streamdeck-atem",
   "CodePathWin": "streamdeck-atem.exe",
-  "Description": "Control Blackmagic ATEM switchers from Stream Deck.",
-  "Icon": "Images/icon",
-  "Name": "Blackmagic Design ATEM [MikanseiLaboratory]",
-  "Version": "0.4.0.0",
+  "Description": "ATEM Remote puts any Blackmagic ATEM switcher on your Stream Deck. Cut, auto, fade to black, program and preview buses, AUX and downstream keys, all from one deck, or from several switchers on your network.\n\nKeys carry live tally: program goes red, preview green, and the DSK keys light up while the keyer is on air or in transition. On Stream Deck +, dials step through AUX sources and media player slots.\n\n- Any number of ATEM switchers, grouped and named in the property inspector\n- Cut, Auto, Cut to Black and Fade to Black\n- Program and Preview source selection, with tally\n- AUX output, downstream keyer cut, fill and on-air\n- Media player stills and clips, with empty slots skipped\n- One supervised session per switcher, reconnecting on its own\n- Keys and Stream Deck + dials\n\nRequirements: an ATEM switcher reachable over the network, Stream Deck 7.1 or later, Windows 10 or 11 (64-bit) or macOS 13 Ventura or later. The plugin only talks to your switchers on your own network and collects no data.\n\nListing artwork was created with AI assistance and edited by hand.",
+  "Icon": "Images/plugin",
+  "Name": "ATEM Remote",
+  "Version": "0.5.0.0",
   "UUID": "dev.miseinul.atem",
   "OS": [
     {
-      "Platform": "mac",
-      "MinimumVersion": "10.15"
-    },
-    {
       "Platform": "windows",
       "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "13"
     }
   ],
   "Software": {
-    "MinimumVersion": "6.9"
+    "MinimumVersion": "7.1"
   },
-  "Category": "Blackmagic Design ATEM [MikanseiLaboratory]",
-  "CategoryIcon": "Images/icon",
+  "Category": "ATEM Remote",
+  "CategoryIcon": "Images/category",
+  "SupportURL": "https://github.com/MikanseiLaboratory/streamdeck-bmd-atem/issues",
+  "URL": "https://github.com/MikanseiLaboratory/streamdeck-bmd-atem",
+  "PropertyInspectorPath": "ui/index.html",
   "Profiles": [],
   "Actions": [
     {
       "UUID": "dev.miseinul.atem.cut",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/cut",
       "Name": "Cut",
       "Controllers": [
         "Keypad",
@@ -37,7 +40,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/cut",
           "TitleAlignment": "middle"
         }
       ],
@@ -45,7 +48,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.auto",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/auto",
       "Name": "Auto",
       "Controllers": [
         "Keypad",
@@ -53,7 +56,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/auto",
           "TitleAlignment": "middle"
         }
       ],
@@ -61,7 +64,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.programinput",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/programinput",
       "Name": "Program Input",
       "Controllers": [
         "Keypad",
@@ -69,7 +72,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/programinput",
           "TitleAlignment": "middle"
         }
       ],
@@ -77,7 +80,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.previewinput",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/previewinput",
       "Name": "Preview Input",
       "Controllers": [
         "Keypad",
@@ -85,7 +88,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/previewinput",
           "TitleAlignment": "middle"
         }
       ],
@@ -93,7 +96,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.cuttoblack",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/cuttoblack",
       "Name": "Cut to Black",
       "Controllers": [
         "Keypad",
@@ -101,7 +104,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/cuttoblack",
           "TitleAlignment": "middle"
         }
       ],
@@ -109,7 +112,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.fadetoblack",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/fadetoblack",
       "Name": "Fade to Black",
       "Controllers": [
         "Keypad",
@@ -117,7 +120,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/fadetoblack",
           "TitleAlignment": "middle"
         }
       ],
@@ -125,7 +128,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.auxoutput",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/auxoutput",
       "Name": "AUX Output",
       "Controllers": [
         "Keypad",
@@ -140,7 +143,7 @@
       },
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/auxoutput",
           "TitleAlignment": "middle"
         }
       ],
@@ -148,7 +151,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.dskauto",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/dskauto",
       "Name": "DSK Auto",
       "Controllers": [
         "Keypad",
@@ -156,7 +159,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/dskauto",
           "TitleAlignment": "middle"
         }
       ],
@@ -164,7 +167,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.dskonair",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/dskonair",
       "Name": "DSK On Air",
       "Controllers": [
         "Keypad",
@@ -172,7 +175,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/dskonair",
           "TitleAlignment": "middle"
         }
       ],
@@ -180,7 +183,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.dskcut",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/dskcut",
       "Name": "DSK Cut Source",
       "Controllers": [
         "Keypad",
@@ -188,7 +191,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/dskcut",
           "TitleAlignment": "middle"
         }
       ],
@@ -196,7 +199,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.dskfill",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/dskfill",
       "Name": "DSK Fill Source",
       "Controllers": [
         "Keypad",
@@ -204,7 +207,7 @@
       ],
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/dskfill",
           "TitleAlignment": "middle"
         }
       ],
@@ -212,7 +215,7 @@
     },
     {
       "UUID": "dev.miseinul.atem.mediaplayer",
-      "Icon": "Images/icon",
+      "Icon": "Images/actions/mediaplayer",
       "Name": "Media Player",
       "Controllers": [
         "Keypad",
@@ -228,12 +231,11 @@
       },
       "States": [
         {
-          "Image": "Images/icon",
+          "Image": "Images/keys/mediaplayer",
           "TitleAlignment": "middle"
         }
       ],
       "Tooltip": "Set the still image or clip a media player plays."
     }
-  ],
-  "PropertyInspectorPath": "ui/index.html"
+  ]
 }

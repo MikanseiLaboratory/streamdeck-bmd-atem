@@ -1,4 +1,4 @@
-# ATEM Plugin for StreamDeck
+# ATEM Remote for Stream Deck
 
 Cross-platform Stream Deck plugin for **Blackmagic ATEM** control. Built with Rust.
 
@@ -37,3 +37,22 @@ cd pi && npm install && npm run build
 ## License
 
 Apache-2.0.
+
+## Requirements
+
+- Stream Deck 7.1 or later
+- Windows 10 or 11 (64-bit), macOS 13 Ventura or later
+- An ATEM switcher reachable over the network
+
+## Icons and Marketplace assets
+
+```sh
+cd tools/marketplace && npm install
+npm run icons     # plugin, category and per-action icons, key faces
+npm run listing   # marketplace/ app icon, thumbnail and gallery
+npm run check     # manifest and asset rules
+```
+
+Icons are generated from `tools/marketplace/glyphs.json` plus the UUID-to-glyph map in
+`tools/marketplace/config.json`, because this plugin paints its keys at runtime instead of
+shipping per-action artwork.

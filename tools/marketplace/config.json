@@ -1,0 +1,111 @@
+{
+  "uuid": "dev.miseinul.atem",
+  "plugin": "dev.miseinul.atem.sdPlugin",
+  "images": "Images",
+  "product": "ATEM Remote",
+  "wordmark": ["ATEM", "Remote"],
+  "accent": "#ff5a4d",
+  "mark": "deck",
+  "device": "mk2",
+  "backdrops": {
+    "hero": "hero-atem.png",
+    "feature": "hero-atem.png",
+    "glow": "icon-backdrop.png"
+  },
+  "chips": ["Windows", "macOS", "Stream Deck XL", "Stream Deck +"],
+  "glyphs": {
+    "cut": "cut",
+    "auto": "auto",
+    "programinput": "program",
+    "previewinput": "preview",
+    "cuttoblack": "ftb",
+    "fadetoblack": "ftb",
+    "auxoutput": "aux",
+    "dskauto": "dsk",
+    "dskonair": "tally",
+    "dskcut": "dsk",
+    "dskfill": "layer",
+    "mediaplayer": "clip"
+  },
+  "thumbnail": {
+    "eyebrow": "STREAM DECK PLUGIN",
+    "subtitle": "Control any ATEM switcher from one deck.",
+    "bullets": [
+      "Cut, auto and fade to black on one deck",
+      "Keys show live program, preview and DSK tally",
+      "Dials for AUX and media player selection"
+    ]
+  },
+  "deck": [
+    { "glyph": "program", "label": "PGM", "bar": "program" },
+    { "glyph": "preview", "label": "PVW", "bar": "preview" },
+    { "glyph": "cut", "label": "CUT", "bar": "amber" },
+    { "glyph": "auto", "label": "AUTO", "bar": "amber" },
+    { "glyph": "ftb", "label": "FTB", "bar": null },
+    { "glyph": "ftb", "label": "CUT-B", "bar": null },
+    { "glyph": "aux", "label": "AUX", "bar": null },
+    { "glyph": "dsk", "label": "DSK A", "bar": null },
+    { "glyph": "tally", "label": "DSK", "bar": "program" },
+    { "glyph": "dsk", "label": "DSK C", "bar": null },
+    { "glyph": "layer", "label": "DSK F", "bar": null },
+    { "glyph": "clip", "label": "MEDIA", "bar": "blue" }
+  ],
+  "gallery": [
+    {
+      "scene": "deck",
+      "slug": "tally",
+      "backdrop": "hero",
+      "eyebrow": "LIVE TALLY",
+      "title": "Tally on the key",
+      "body": "Program, preview and DSK state, straight from the switcher.",
+      "bullets": [
+        "Red while the source is on air",
+        "Green while it sits on preview",
+        "DSK On Air and Auto light up during a transition"
+      ],
+      "footnote": "The plugin keeps one supervised session per switcher, so keys follow the ATEM."
+    },
+    {
+      "scene": "panel",
+      "slug": "dials",
+      "backdrop": "feature",
+      "eyebrow": "STREAM DECK +",
+      "title": "Dials for AUX and media",
+      "body": "Step through sources without leaving the deck.",
+      "footnote": "AUX sources and media player slots, with empty slots skipped.",
+      "cells": [
+        { "glyph": "aux", "label": "AUX source", "value": "Input 3", "fill": 0.42 },
+        { "glyph": "clip", "label": "Media player", "value": "Still 4", "fill": 0.6 },
+        { "glyph": "dsk", "label": "DSK", "value": "Pre-filled", "fill": 0.5 },
+        { "glyph": "tally", "label": "On air", "value": "Program", "fill": 0.8 }
+      ]
+    },
+    {
+      "scene": "tiles",
+      "slug": "functions",
+      "backdrop": "hero",
+      "eyebrow": "EVERY FUNCTION",
+      "title": "Built for live switching",
+      "bullets": [
+        "Cut, auto, cut to black and fade to black",
+        "Program, preview, AUX and DSK sources",
+        "12 actions, keypad and Stream Deck + dials",
+        "One deck for every ATEM on the network"
+      ],
+      "cells": [
+        { "glyph": "cut", "label": "CUT", "bar": "amber" },
+        { "glyph": "auto", "label": "AUTO", "bar": "amber" },
+        { "glyph": "program", "label": "PGM", "bar": "program" },
+        { "glyph": "preview", "label": "PVW", "bar": "preview" },
+        { "glyph": "ftb", "label": "FTB", "bar": null },
+        { "glyph": "aux", "label": "AUX", "bar": null },
+        { "glyph": "dsk", "label": "DSK", "bar": null },
+        { "glyph": "tally", "label": "ON AIR", "bar": "program" },
+        { "glyph": "layer", "label": "FILL", "bar": null },
+        { "glyph": "clip", "label": "MEDIA", "bar": "blue" },
+        { "glyph": "grid", "label": "MULTI", "bar": null },
+        { "glyph": "link", "label": "LINK", "bar": null }
+      ]
+    }
+  ]
+}

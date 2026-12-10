@@ -89,6 +89,9 @@ jobs:
         working-directory: pi
         run: npm ci && npm run build
 
+      - name: Check Marketplace requirements
+        run: node tools/marketplace/check-marketplace.mjs
+
       - name: Install Stream Deck CLI
         run: npm install -g @elgato/cli@latest
 
