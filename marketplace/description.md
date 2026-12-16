@@ -19,14 +19,4 @@ Keys carry live tally: program goes red, preview green, and the DSK keys light u
 
 Requirements: an ATEM switcher reachable over the network, Stream Deck 7.1 or later, Windows 10 or 11 (64-bit) or macOS 13 Ventura or later. The plugin only talks to your switchers on your own network and collects no data.
 
-Listing artwork was created with AI assistance and edited by hand.
-
 ---
-
-## AI usage
-
-Declare the images next to the media upload:
-
-> The listing thumbnail, gallery backdrops and app icon background were generated with an AI image
-> model (Gemini image generation, via Google Antigravity) and composited by hand. The Stream Deck
-> device, key faces and on-screen values are drawn from the plugin's own artwork.

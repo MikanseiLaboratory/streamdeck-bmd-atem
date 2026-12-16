@@ -1,5 +1,10 @@
 # Release notes
 
+## 0.5.2.0
+
+- The listing media is drawn by the repository's own build script: the background is an SVG gradient and every deck, key and label comes from the plugin's rendering code.
+- The description in the manifest no longer carries the artwork note and now matches the Marketplace listing text.
+
 ## 0.5.1.0
 
 - Marketplace compliance: the action list is now 30 entries (the guideline ceiling); hidden entries stay registered and keep their UUIDs.

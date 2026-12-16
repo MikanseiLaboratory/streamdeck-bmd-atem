@@ -3,16 +3,19 @@
   "plugin": "dev.miseinul.atem.sdPlugin",
   "images": "Images",
   "product": "ATEM Remote",
-  "wordmark": ["ATEM", "Remote"],
+  "wordmark": [
+    "ATEM",
+    "Remote"
+  ],
   "accent": "#ff5a4d",
   "mark": "deck",
   "device": "mk2",
-  "backdrops": {
-    "hero": "hero-atem.png",
-    "feature": "hero-atem.png",
-    "glow": "icon-backdrop.png"
-  },
-  "chips": ["Windows", "macOS", "Stream Deck XL", "Stream Deck +"],
+  "chips": [
+    "Windows",
+    "macOS",
+    "Stream Deck XL",
+    "Stream Deck +"
+  ],
   "glyphs": {
     "cut": "cut",
     "auto": "auto",
@@ -37,18 +40,66 @@
     ]
   },
   "deck": [
-    { "glyph": "program", "label": "PGM", "bar": "program" },
-    { "glyph": "preview", "label": "PVW", "bar": "preview" },
-    { "glyph": "cut", "label": "CUT", "bar": "amber" },
-    { "glyph": "auto", "label": "AUTO", "bar": "amber" },
-    { "glyph": "ftb", "label": "FTB", "bar": null },
-    { "glyph": "ftb", "label": "CUT-B", "bar": null },
-    { "glyph": "aux", "label": "AUX", "bar": null },
-    { "glyph": "dsk", "label": "DSK A", "bar": null },
-    { "glyph": "tally", "label": "DSK", "bar": "program" },
-    { "glyph": "dsk", "label": "DSK C", "bar": null },
-    { "glyph": "layer", "label": "DSK F", "bar": null },
-    { "glyph": "clip", "label": "MEDIA", "bar": "blue" }
+    {
+      "glyph": "program",
+      "label": "PGM",
+      "bar": "program"
+    },
+    {
+      "glyph": "preview",
+      "label": "PVW",
+      "bar": "preview"
+    },
+    {
+      "glyph": "cut",
+      "label": "CUT",
+      "bar": "amber"
+    },
+    {
+      "glyph": "auto",
+      "label": "AUTO",
+      "bar": "amber"
+    },
+    {
+      "glyph": "ftb",
+      "label": "FTB",
+      "bar": null
+    },
+    {
+      "glyph": "ftb",
+      "label": "CUT-B",
+      "bar": null
+    },
+    {
+      "glyph": "aux",
+      "label": "AUX",
+      "bar": null
+    },
+    {
+      "glyph": "dsk",
+      "label": "DSK A",
+      "bar": null
+    },
+    {
+      "glyph": "tally",
+      "label": "DSK",
+      "bar": "program"
+    },
+    {
+      "glyph": "dsk",
+      "label": "DSK C",
+      "bar": null
+    },
+    {
+      "glyph": "layer",
+      "label": "DSK F",
+      "bar": null
+    },
+    {
+      "glyph": "clip",
+      "label": "MEDIA",
+      "bar": "blue"
+    }
   ],
   "gallery": [
     {
@@ -74,10 +125,30 @@
       "body": "Step through sources without leaving the deck.",
       "footnote": "AUX sources and media player slots, with empty slots skipped.",
       "cells": [
-        { "glyph": "aux", "label": "AUX source", "value": "Input 3", "fill": 0.42 },
-        { "glyph": "clip", "label": "Media player", "value": "Still 4", "fill": 0.6 },
-        { "glyph": "dsk", "label": "DSK", "value": "Pre-filled", "fill": 0.5 },
-        { "glyph": "tally", "label": "On air", "value": "Program", "fill": 0.8 }
+        {
+          "glyph": "aux",
+          "label": "AUX source",
+          "value": "Input 3",
+          "fill": 0.42
+        },
+        {
+          "glyph": "clip",
+          "label": "Media player",
+          "value": "Still 4",
+          "fill": 0.6
+        },
+        {
+          "glyph": "dsk",
+          "label": "DSK",
+          "value": "Pre-filled",
+          "fill": 0.5
+        },
+        {
+          "glyph": "tally",
+          "label": "On air",
+          "value": "Program",
+          "fill": 0.8
+        }
       ]
     },
     {
@@ -93,18 +164,66 @@
         "One deck for every ATEM on the network"
       ],
       "cells": [
-        { "glyph": "cut", "label": "CUT", "bar": "amber" },
-        { "glyph": "auto", "label": "AUTO", "bar": "amber" },
-        { "glyph": "program", "label": "PGM", "bar": "program" },
-        { "glyph": "preview", "label": "PVW", "bar": "preview" },
-        { "glyph": "ftb", "label": "FTB", "bar": null },
-        { "glyph": "aux", "label": "AUX", "bar": null },
-        { "glyph": "dsk", "label": "DSK", "bar": null },
-        { "glyph": "tally", "label": "ON AIR", "bar": "program" },
-        { "glyph": "layer", "label": "FILL", "bar": null },
-        { "glyph": "clip", "label": "MEDIA", "bar": "blue" },
-        { "glyph": "grid", "label": "MULTI", "bar": null },
-        { "glyph": "link", "label": "LINK", "bar": null }
+        {
+          "glyph": "cut",
+          "label": "CUT",
+          "bar": "amber"
+        },
+        {
+          "glyph": "auto",
+          "label": "AUTO",
+          "bar": "amber"
+        },
+        {
+          "glyph": "program",
+          "label": "PGM",
+          "bar": "program"
+        },
+        {
+          "glyph": "preview",
+          "label": "PVW",
+          "bar": "preview"
+        },
+        {
+          "glyph": "ftb",
+          "label": "FTB",
+          "bar": null
+        },
+        {
+          "glyph": "aux",
+          "label": "AUX",
+          "bar": null
+        },
+        {
+          "glyph": "dsk",
+          "label": "DSK",
+          "bar": null
+        },
+        {
+          "glyph": "tally",
+          "label": "ON AIR",
+          "bar": "program"
+        },
+        {
+          "glyph": "layer",
+          "label": "FILL",
+          "bar": null
+        },
+        {
+          "glyph": "clip",
+          "label": "MEDIA",
+          "bar": "blue"
+        },
+        {
+          "glyph": "grid",
+          "label": "MULTI",
+          "bar": null
+        },
+        {
+          "glyph": "link",
+          "label": "LINK",
+          "bar": null
+        }
       ]
     }
   ]
